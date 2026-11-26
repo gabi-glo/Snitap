@@ -1,4 +1,4 @@
-# Snitap 🛼
+# Snitap
 
 Landing page moderna e vibrante para a marca de patins **Snitap**, focada em um design atrativo e chamadas para ação (CTA).
 
